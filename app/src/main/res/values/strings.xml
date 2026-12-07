@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand name: not translated. Referenced by AndroidManifest.xml. -->
+    <string name="app_name" translatable="false">Sillage</string>
+
+    <!-- Main navigation destinations -->
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Player -->
+    <string name="player_now_playing">Now playing</string>
+
+    <!-- Library categories -->
+    <string name="library_songs">Songs</string>
+    <string name="library_albums">Albums</string>
+    <string name="library_artists">Artists</string>
+    <string name="library_folders">Folders</string>
+
+    <!-- Collections -->
+    <string name="collection_favorites">Favorites</string>
+    <string name="collection_recently_played">Recently played</string>
+
+    <!-- Playback controls (also used as accessibility content descriptions) -->
+    <string name="playback_play">Play</string>
+    <string name="playback_pause">Pause</string>
+    <string name="playback_next">Next</string>
+    <string name="playback_previous">Previous</string>
+
+</resources>
