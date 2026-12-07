@@ -2,7 +2,7 @@
 # Sillage (working name). Versions verified 2026-12-06 on paper; NOT build-tested.
 
 [versions]
-compileSdk = "36"
+compileSdk = "37"
 targetSdk = "36"
 minSdk = "26"
 
