@@ -63,7 +63,7 @@ jobs:
           fi
           echo "ANDROID_HOME=$sdk_root" >> "$GITHUB_ENV"
           yes | "$sdkmanager" --licenses >/dev/null 2>&1 || true
-          "$sdkmanager" "platforms;android-${ANDROID_PLATFORM}" "build-tools;${ANDROID_BUILD_TOOLS}"
+          "$sdkmanager" --channel=3 "platforms;android-${ANDROID_PLATFORM}" "build-tools;${ANDROID_BUILD_TOOLS}"
           test -d "$sdk_root/platforms/android-${ANDROID_PLATFORM}"
           test -d "$sdk_root/build-tools/${ANDROID_BUILD_TOOLS}"
 
